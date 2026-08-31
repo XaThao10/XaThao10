@@ -81,7 +81,7 @@ fun_fact: "I'm a visual thinker — I love turning complex ideas into simple, in
 <a href="https://www.linkedin.com/in/xathao" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="[xathao.netlify.app](https://xathao.netlify.app/)" target="_blank">
+<a href="https://xathao.netlify.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
