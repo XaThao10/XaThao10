@@ -1,6 +1,4 @@
-# Hi, I'm Xa 👋
-
-### Senior Web Developer · Front-end & CMS · Minnesota
+<img src="./header.svg" width="100%" alt="Xa Thao, Senior Web Developer" />
 
 I have 7+ years of experience building websites, from design handoff through QA, deployment and maintenance. I work mostly on the front end and in AEM and WordPress, and I care about clean, accessible, maintainable code.
 
@@ -11,7 +9,7 @@ I have 7+ years of experience building websites, from design handoff through QA,
 
 ### What I do
 
-| | |
+| Area | Experience |
 |---|---|
 | **Enterprise CMS** | 4+ years with Adobe Experience Manager, including AEM as a Cloud Service |
 | **WordPress** | 5+ years of themes, plugins, WooCommerce and integrations |
