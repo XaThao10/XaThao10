@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Xa Thao, Senior Web Developer">
+<style>
+.a{animation:a 11s ease-in-out infinite alternate}
+.b{animation:b 13s ease-in-out infinite alternate}
+.c{animation:c 9s ease-in-out infinite alternate}
+@keyframes a{to{transform:translate(260px,70px)}}
+@keyframes b{to{transform:translate(-300px,-50px)}}
+@keyframes c{to{transform:translate(-160px,90px)}}
+.r{opacity:0;animation:r 12s infinite}
+@keyframes r{0%{opacity:0;transform:translateY(16px)}4%,22%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-16px)}}
+.p{animation:p 2s ease-in-out infinite}
+@keyframes p{50%{opacity:.25}}
+.u{opacity:0;animation:u .7s ease-out forwards}
+@keyframes u{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.u{opacity:1}.r1{opacity:1}}
+</style>
+<defs>
+<clipPath id="k"><rect width="1200" height="380" rx="24"/></clipPath>
+<filter id="f" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="70"/></filter>
+<pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern>
+<linearGradient id="t" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0" spreadMethod="reflect">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1000 0" dur="7s" repeatCount="indefinite"/>
+</linearGradient>
+</defs>
+<g clip-path="url(#k)">
+<rect width="1200" height="380" fill="#0a0a14"/>
+<g filter="url(#f)" opacity=".75">
+<circle class="a" cx="180" cy="80" r="150" fill="#7c3aed"/>
+<circle class="b" cx="1050" cy="300" r="170" fill="#0891b2"/>
+<circle class="c" cx="780" cy="20" r="110" fill="#db2777"/>
+</g>
+<rect width="1200" height="380" fill="url(#g)"/>
+<g class="u">
+<rect x="64" y="46" width="236" height="34" rx="17" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".18"/>
+<circle class="p" cx="86" cy="63" r="5" fill="#34d399"/>
+<text x="102" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e5e7eb">Senior Web Developer</text>
+</g>
+<g class="u" style="animation-delay:.15s"><text x="60" y="180" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-2" fill="url(#t)">Xa Thao</text></g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="28" fill="#c4b5fd">
+<text x="64" y="240" fill="#22d3ee">&gt;</text>
+<text class="r r1" style="animation-delay:0s" x="94" y="240">Front-end engineering</text>
+<text class="r r2" style="animation-delay:3s" x="94" y="240">Adobe Experience Manager</text>
+<text class="r r3" style="animation-delay:6s" x="94" y="240">WordPress development</text>
+<text class="r r4" style="animation-delay:9s" x="94" y="240">Design to production</text>
+</g>
+<g class="u" style="animation-delay:0.35s"><rect x="64" y="296" width="64" height="38" rx="10" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text x="96.0" y="320" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f3f4f6">AEM</text></g>
+<g class="u" style="animation-delay:0.45s"><rect x="140" y="296" width="121" height="38" rx="10" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text x="200.5" y="320" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f3f4f6">WordPress</text></g>
+<g class="u" style="animation-delay:0.55s"><rect x="273" y="296" width="131" height="38" rx="10" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text x="338.5" y="320" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f3f4f6">JavaScript</text></g>
+<g class="u" style="animation-delay:0.65s"><rect x="416" y="296" width="83" height="38" rx="10" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text x="457.5" y="320" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f3f4f6">React</text></g>
+<g class="u" style="animation-delay:0.75s"><rect x="511" y="296" width="64" height="38" rx="10" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text x="543.0" y="320" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f3f4f6">Vue</text></g>
+<g class="u" style="animation-delay:0.85s"><rect x="587" y="296" width="74" height="38" rx="10" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/><text x="624.0" y="320" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f3f4f6">GSAP</text></g>
+<text x="1136" y="320" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#9ca3af">Minnesota · 7+ years</text>
+</g>
+</svg>
